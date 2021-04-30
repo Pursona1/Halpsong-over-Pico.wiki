@@ -3,6 +3,3 @@ Well the chart's kinda bad but it'll get better and better when i create more mo
 
 https://www.youtube.com/user/CrombieTheZombie
 Dude who made halpsong
--------------------------------------------
-dsadjsafhdsahjdfas.png
-picture of the mod
